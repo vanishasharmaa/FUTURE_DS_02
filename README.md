@@ -21,7 +21,7 @@ A business-focused churn analysis built on the Telco Customer Churn dataset, exp
 | **Tool** | Tableau Desktop |
 | **Dataset** | Telco Customer Churn (Kaggle – blastchar) |
 | **Records** | 7,043 customers · 21 variables |
-| **Analyst** | Vasu · MPSTME (MBA Tech, Computer Engineering) |
+| **Analyst** | Vanisha · MPSTME (B-Tech, Computer Science) |
 
 ---
 
